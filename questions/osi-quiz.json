@@ -1,42 +1,86 @@
 {
-  "generated_at": "2026-12-05T15:24:26.999Z",
+  "generated_at": "2026-12-06T15:26:51.549Z",
   "source": "groq/openai/gpt-oss-120b",
   "questions": [
     {
-      "q": "¿En qué capa del modelo OSI se encuentra el protocolo IP?",
+      "q": "¿Cuál es la capa del modelo OSI responsable del encaminamiento (routing) de paquetes?",
       "opts": [
-        "Capa de Enlace de datos",
-        "Capa de Red",
-        "Capa de Transporte",
-        "Capa de Aplicación"
+        "Enlace de datos",
+        "Red",
+        "Transporte",
+        "Sesión"
       ],
       "correct": 1,
-      "exp": "IP opera en la capa 3 (Red) del modelo OSI."
+      "exp": "La capa 3, llamada Red, gestiona el encaminamiento y la dirección lógica entre redes."
     },
     {
-      "q": "¿Cuál es la PDU (Unidad de Datos) que se utiliza en la capa de Transporte?",
+      "q": "¿Cómo se llama la Unidad de Datos de Protocolo (PDU) en la capa de Transporte del modelo OSI?",
       "opts": [
-        "Datagrama",
         "Segmento",
-        "Trama",
-        "Paquete"
+        "Datagrama",
+        "Paquete",
+        "Trama"
       ],
-      "correct": 1,
-      "exp": "En la capa de Transporte, la PDU se llama segmento (TCP) o datagrama (UDP)."
+      "correct": 0,
+      "exp": "En la capa de Transporte, la PDU se denomina segmento (para TCP) o datagrama (para UDP)."
     },
     {
-      "q": "¿Qué puerto TCP está reservado por defecto para el protocolo HTTPS?",
+      "q": "¿Cuál de los siguientes protocolos opera en la capa de Aplicación del modelo TCP/IP?",
       "opts": [
-        "80",
-        "443",
-        "21",
-        "25"
+        "HTTP",
+        "TCP",
+        "IP",
+        "ARP"
       ],
-      "correct": 1,
-      "exp": "HTTPS utiliza el puerto 443/TCP por convención."
+      "correct": 0,
+      "exp": "HTTP funciona en la capa de Aplicación, proporcionando servicios web."
     },
     {
-      "q": "En el modelo TCP/IP, ¿a qué capa corresponde la capa de Sesión del modelo OSI?",
+      "q": "El puerto TCP número 22 está asignado típicamente a:",
+      "opts": [
+        "SSH",
+        "FTP",
+        "Telnet",
+        "DNS"
+      ],
+      "correct": 0,
+      "exp": "El puerto 22 es el puerto estándar para el servicio Secure Shell (SSH)."
+    },
+    {
+      "q": "¿Qué dispositivo de red opera principalmente en la capa 2 del modelo OSI?",
+      "opts": [
+        "Switch",
+        "Router",
+        "Firewall",
+        "Proxy"
+      ],
+      "correct": 0,
+      "exp": "Los switches funcionan en la capa de Enlace de datos, usando direcciones MAC para reenviar tramas."
+    },
+    {
+      "q": "Durante el proceso de encapsulamiento, ¿qué información se añade en la capa de Enlace de datos?",
+      "opts": [
+        "Dirección IP",
+        "Dirección MAC",
+        "Número de puerto",
+        "Checksum de capa de aplicación"
+      ],
+      "correct": 1,
+      "exp": "La capa de Enlace añade la dirección MAC de origen y destino en la trama."
+    },
+    {
+      "q": "¿Cuál es la diferencia fundamental entre TCP y UDP?",
+      "opts": [
+        "TCP usa puertos, UDP no",
+        "TCP es orientado a conexión y UDP no",
+        "UDP garantiza entrega, TCP no",
+        "TCP solo funciona en capa 2"
+      ],
+      "correct": 1,
+      "exp": "TCP establece una conexión y garantiza la entrega; UDP es sin conexión y no garantiza la entrega."
+    },
+    {
+      "q": "En el modelo TCP/IP, la capa de Sesión del modelo OSI se mapea a:",
       "opts": [
         "Capa de Enlace",
         "Capa de Red",
@@ -44,128 +88,84 @@
         "Capa de Aplicación"
       ],
       "correct": 3,
-      "exp": "El modelo TCP/IP combina las capas de Sesión, Presentación y Aplicación en una sola capa de Aplicación."
+      "exp": "Las funciones de sesión se incluyen dentro de la capa de Aplicación del modelo TCP/IP."
     },
     {
-      "q": "¿Cuál de los siguientes dispositivos opera principalmente en la capa 2 del modelo OSI?",
-      "opts": [
-        "Router",
-        "Switch de capa 2",
-        "Firewall de aplicación",
-        "Servidor DNS"
-      ],
-      "correct": 1,
-      "exp": "Un switch de capa 2 trabaja en la capa de Enlace de datos, usando direcciones MAC."
-    },
-    {
-      "q": "Durante la encapsulación, ¿qué información se añade al paquete cuando pasa de la capa de Red a la capa de Enlace?",
-      "opts": [
-        "Dirección IP de origen y destino",
-        "Dirección MAC de origen y destino",
-        "Número de puerto origen y destino",
-        "Checksum del segmento"
-      ],
-      "correct": 1,
-      "exp": "La capa de Enlace agrega direcciones MAC de origen y destino al marco."
-    },
-    {
-      "q": "¿Cuál es la principal diferencia entre TCP y UDP?",
-      "opts": [
-        "TCP es sin conexión, UDP es orientado a conexión",
-        "TCP garantiza entrega y orden, UDP no lo hace",
-        "TCP usa puertos, UDP no",
-        "UDP tiene mayor sobrecarga que TCP"
-      ],
-      "correct": 1,
-      "exp": "TCP ofrece entrega fiable y ordenada; UDP es sin conexión y no garantiza entrega."
-    },
-    {
-      "q": "¿Qué capa del modelo OSI se encarga de la codificación y compresión de datos?",
-      "opts": [
-        "Capa de Presentación",
-        "Capa de Sesión",
-        "Capa de Aplicación",
-        "Capa de Transporte"
-      ],
-      "correct": 0,
-      "exp": "La capa de Presentación maneja la sintaxis, codificación y compresión."
-    },
-    {
-      "q": "En el modelo TCP/IP, ¿cuántas capas tiene la arquitectura y cuál es la capa equivalente a la capa de Enlace de datos del modelo OSI?",
-      "opts": [
-        "4 capas; la capa de Red",
-        "4 capas; la capa de Acceso a la Red",
-        "5 capas; la capa de Enlace",
-        "3 capas; la capa de Internet"
-      ],
-      "correct": 1,
-      "exp": "El modelo TCP/IP tiene 4 capas; la capa de Acceso a la Red agrupa las capas Física y de Enlace del modelo OSI."
-    },
-    {
-      "q": "¿Cuál de los siguientes protocolos funciona en la capa de Aplicación del modelo OSI y utiliza el puerto 53/UDP?",
-      "opts": [
-        "HTTP",
-        "DNS",
-        "SMTP",
-        "FTP"
-      ],
-      "correct": 1,
-      "exp": "DNS usa el puerto 53/UDP (y también TCP) en la capa de Aplicación."
-    },
-    {
-      "q": "¿Qué tipo de dirección se utiliza en la capa de Red para identificar dispositivos finales?",
-      "opts": [
-        "Dirección MAC",
-        "Dirección IP",
-        "Número de puerto",
-        "Identificador de proceso"
-      ],
-      "correct": 1,
-      "exp": "La capa de Red usa direcciones IP (IPv4 o IPv6) para identificar hosts."
-    },
-    {
-      "q": "¿Cuál es el campo que indica el número de secuencia en un segmento TCP?",
-      "opts": [
-        "Checksum",
-        "Urgent Pointer",
-        "Sequence Number",
-        "Acknowledgment Number"
-      ],
-      "correct": 2,
-      "exp": "El campo 'Sequence Number' lleva el número de secuencia del segmento TCP."
-    },
-    {
-      "q": "En una comunicación cliente‑servidor, ¿qué capa del modelo OSI verifica que la sesión esté establecida antes de transmitir datos?",
-      "opts": [
-        "Capa de Transporte",
-        "Capa de Sesión",
-        "Capa de Red",
-        "Capa de Presentación"
-      ],
-      "correct": 1,
-      "exp": "La capa de Sesión controla el establecimiento, mantenimiento y terminación de la sesión."
-    },
-    {
-      "q": "¿Qué dispositivo se utiliza para conectar dos redes diferentes y toma decisiones basadas en la dirección IP?",
-      "opts": [
-        "Switch",
-        "Hub",
-        "Router",
-        "Repeater"
-      ],
-      "correct": 2,
-      "exp": "Un router opera en la capa de Red y dirige el tráfico usando direcciones IP."
-    },
-    {
-      "q": "¿Cuál es la PDU que se genera en la capa Física al transmitir bits por el medio?",
+      "q": "¿Cómo se denomina la PDU en la capa de Red del modelo OSI?",
       "opts": [
         "Trama",
-        "Bits",
+        "Segmento",
         "Paquete",
-        "Segmento"
+        "Bit"
       ],
-      "correct": 1,
-      "exp": "En la capa Física, la unidad elemental es el bit; la PDU se representa como una secuencia de bits."
+      "correct": 2,
+      "exp": "En la capa de Red la PDU se llama paquete."
+    },
+    {
+      "q": "¿Qué protocolo de capa 2 se utiliza para resolver direcciones IP a direcciones MAC?",
+      "opts": [
+        "ARP",
+        "ICMP",
+        "DHCP",
+        "SNMP"
+      ],
+      "correct": 0,
+      "exp": "ARP (Address Resolution Protocol) traduce direcciones IP en direcciones MAC."
+    },
+    {
+      "q": "¿Cuántas capas tiene el modelo TCP/IP?",
+      "opts": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 0,
+      "exp": "El modelo TCP/IP está compuesto por 4 capas: Enlace, Internet, Transporte y Aplicación."
+    },
+    {
+      "q": "¿Cuál es el puerto estándar utilizado por DNS sobre UDP?",
+      "opts": [
+        "53",
+        "80",
+        "443",
+        "25"
+      ],
+      "correct": 0,
+      "exp": "El puerto 53 es el puerto asignado al servicio DNS, tanto TCP como UDP."
+    },
+    {
+      "q": "¿Qué capa del modelo OSI se encarga de la compresión y cifrado de datos?",
+      "opts": [
+        "Presentación",
+        "Aplicación",
+        "Sesión",
+        "Transporte"
+      ],
+      "correct": 0,
+      "exp": "La capa de Presentación gestiona la representación, compresión y cifrado de la información."
+    },
+    {
+      "q": "Un router opera principalmente en qué capa del modelo OSI?",
+      "opts": [
+        "Capa 3",
+        "Capa 2",
+        "Capa 4",
+        "Capa 7"
+      ],
+      "correct": 0,
+      "exp": "Los routers toman decisiones de encaminamiento en la capa 3, la capa de Red."
+    },
+    {
+      "q": "En la pila TCP/IP, ¿en qué capa se sitúa el protocolo ICMP?",
+      "opts": [
+        "Red",
+        "Transporte",
+        "Aplicación",
+        "Enlace"
+      ],
+      "correct": 0,
+      "exp": "ICMP forma parte de la capa de Internet (Red) y se usa para mensajes de control y diagnóstico."
     }
   ]
 }
