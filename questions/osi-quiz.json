@@ -1,9 +1,119 @@
 {
-  "generated_at": "2026-12-07T18:52:14.218Z",
+  "generated_at": "2026-12-08T17:55:55.103Z",
   "source": "groq/openai/gpt-oss-120b",
   "questions": [
     {
-      "q": "¿En qué capa del modelo OSI se realiza el encaminamiento (routing)?",
+      "q": "¿Cuál capa del modelo OSI se encarga de la fiabilidad de extremo a extremo?",
+      "opts": [
+        "Capa de Transporte",
+        "Capa de Red",
+        "Capa de Sesión",
+        "Capa de Aplicación"
+      ],
+      "correct": 0,
+      "exp": "La capa de Transporte (capa 4) proporciona control de errores y retransmisiones para garantizar la fiabilidad."
+    },
+    {
+      "q": "¿Cómo se denomina la unidad de datos (PDU) en la capa de Red?",
+      "opts": [
+        "Trama",
+        "Paquete",
+        "Segmento",
+        "Bit"
+      ],
+      "correct": 1,
+      "exp": "En la capa de Red la PDU se llama paquete (packet)."
+    },
+    {
+      "q": "¿Qué protocolo de la capa de Transporte del modelo TCP/IP brinda un servicio sin conexión?",
+      "opts": [
+        "TCP",
+        "UDP",
+        "ICMP",
+        "HTTP"
+      ],
+      "correct": 1,
+      "exp": "UDP (User Datagram Protocol) es orientado a datagramas y no establece conexión previa."
+    },
+    {
+      "q": "¿Cuál es el número de puerto predeterminado para HTTPS?",
+      "opts": [
+        "80",
+        "443",
+        "21",
+        "25"
+      ],
+      "correct": 1,
+      "exp": "El puerto 443 está asignado por IANA al tráfico HTTPS."
+    },
+    {
+      "q": "¿Qué dispositivo opera en la capa 2 del modelo OSI y utiliza direcciones MAC para reenviar tramas?",
+      "opts": [
+        "Router",
+        "Switch",
+        "Hub",
+        "Módem"
+      ],
+      "correct": 1,
+      "exp": "Un switch trabaja en la capa de Enlace de datos y toma decisiones de reenvío usando direcciones MAC."
+    },
+    {
+      "q": "En el proceso de \"three‑way handshake\" de TCP, ¿qué bandera(s) están activas en el segundo segmento?",
+      "opts": [
+        "SYN",
+        "ACK",
+        "SYN+ACK",
+        "FIN"
+      ],
+      "correct": 2,
+      "exp": "El segundo segmento lleva tanto la bandera SYN como la ACK, formando un SYN+ACK."
+    },
+    {
+      "q": "¿A qué capa del modelo TCP/IP corresponde la capa de Presentación del modelo OSI?",
+      "opts": [
+        "Capa de Aplicación",
+        "Capa de Transporte",
+        "Capa de Internet",
+        "Capa de Acceso a la Red"
+      ],
+      "correct": 0,
+      "exp": "La capa de Presentación (capa 6) se engloba dentro de la capa de Aplicación del modelo TCP/IP."
+    },
+    {
+      "q": "¿Qué protocolo se utiliza para traducir nombres de dominio a direcciones IP?",
+      "opts": [
+        "DHCP",
+        "DNS",
+        "ARP",
+        "FTP"
+      ],
+      "correct": 1,
+      "exp": "El Sistema de Nombres de Dominio (DNS) resuelve nombres a direcciones IP."
+    },
+    {
+      "q": "Durante la encapsulación, ¿qué encabezado se agrega primero, más cercano a los datos, al enviarse desde la capa de Aplicación hasta la capa Física?",
+      "opts": [
+        "Encabezado de Transporte",
+        "Encabezado de Red",
+        "Encabezado de Enlace de datos",
+        "Codificación física"
+      ],
+      "correct": 0,
+      "exp": "Primero se agrega el encabezado de la capa de Transporte (segmento) sobre los datos de la aplicación."
+    },
+    {
+      "q": "¿Cuál es el tamaño máximo de la carga útil de un datagrama UDP?",
+      "opts": [
+        "65 535 bytes",
+        "1 500 bytes",
+        "4 294 967 295 bytes",
+        "8 192 bytes"
+      ],
+      "correct": 0,
+      "exp": "El campo de longitud de UDP permite un máximo de 65 535 bytes (incluyendo encabezado); la carga útil máxima es ligeramente menor."
+    },
+    {
+      "q": "¿En qué capa del modelo OSI se realiza el enrutamiento de paquetes?",
       "opts": [
         "Capa de Enlace de datos",
         "Capa de Red",
@@ -11,161 +121,62 @@
         "Capa de Sesión"
       ],
       "correct": 1,
-      "exp": "El encaminamiento es función de la Capa de Red, que determina la ruta de los paquetes."
+      "exp": "El enrutamiento es función de la capa de Red (capa 3)."
     },
     {
-      "q": "¿Cuál es la unidad de datos (PDU) que se denomina en la capa de Transporte?",
+      "q": "¿Qué protocolo opera en la capa de Red dentro del conjunto TCP/IP?",
       "opts": [
-        "Segmento",
-        "Datagrama",
-        "Trama",
-        "Paquete"
-      ],
-      "correct": 0,
-      "exp": "En la capa de Transporte se utiliza el segmento (TCP) o datagrama (UDP); el término segmento es el habitual."
-    },
-    {
-      "q": "¿Qué protocolo de la capa de Aplicación utiliza el puerto 53?",
-      "opts": [
-        "HTTP",
-        "SMTP",
-        "DNS",
-        "FTP"
-      ],
-      "correct": 2,
-      "exp": "El DNS resuelve nombres y opera habitualmente en el puerto 53."
-    },
-    {
-      "q": "En el modelo TCP/IP, la capa Internet corresponde principalmente a cuál(es) capa(s) del modelo OSI?",
-      "opts": [
-        "Capa Física y Enlace",
-        "Capa de Red",
-        "Capa de Transporte y Sesión",
-        "Capa de Aplicación"
-      ],
-      "correct": 1,
-      "exp": "La capa Internet del modelo TCP/IP se alinea con la Capa de Red del modelo OSI."
-    },
-    {
-      "q": "Durante la encapsulación, ¿qué encabezado se añade primero cuando un host envía datos usando TCP sobre IPv4 sobre Ethernet?",
-      "opts": [
-        "Encabezado TCP, luego IPv4, luego Ethernet",
-        "Encabezado Ethernet, luego IPv4, luego TCP",
-        "Encabezado IPv4, luego TCP, luego Ethernet",
-        "Encabezado TCP, luego Ethernet, luego IPv4"
-      ],
-      "correct": 0,
-      "exp": "Se añaden los encabezados de arriba hacia abajo: primero TCP, después IPv4 y por último Ethernet."
-    },
-    {
-      "q": "¿Qué dispositivo opera en la capa 2 y aprende direcciones MAC?",
-      "opts": [
-        "Router",
-        "Switch",
-        "Hub",
-        "Firewall"
-      ],
-      "correct": 1,
-      "exp": "Los switches son dispositivos de capa 2 que construyen tablas de direcciones MAC aprendiendo el tráfico."
-    },
-    {
-      "q": "¿Cuál es el número de puerto asignado a HTTPS por la IANA?",
-      "opts": [
-        "80",
-        "443",
-        "22",
-        "25"
-      ],
-      "correct": 1,
-      "exp": "HTTPS utiliza el puerto 443, mientras que el 80 corresponde a HTTP."
-    },
-    {
-      "q": "¿Cuál de las siguientes afirmaciones sobre TCP y UDP es FALSA?",
-      "opts": [
-        "TCP proporciona entrega fiable y ordenada",
-        "UDP garantiza la entrega de paquetes",
-        "TCP usa el proceso de three‑way handshake",
-        "UDP es sin conexión"
-      ],
-      "correct": 1,
-      "exp": "UDP no garantiza la entrega; es un protocolo no fiable."
-    },
-    {
-      "q": "En el modelo OSI, ¿qué capa se encarga de la encriptación y desencriptación?",
-      "opts": [
-        "Capa de Presentación",
-        "Capa de Aplicación",
-        "Capa de Sesión",
-        "Capa de Transporte"
-      ],
-      "correct": 0,
-      "exp": "La Capa de Presentación gestiona la representación de datos, incluida la encriptación."
-    },
-    {
-      "q": "¿Cómo se llama la PDU en la capa de Red?",
-      "opts": [
-        "Paquete",
-        "Trama",
-        "Segmento",
-        "Datagrama"
-      ],
-      "correct": 0,
-      "exp": "En la capa de Red la unidad de datos se llama paquete."
-    },
-    {
-      "q": "¿Qué capas del modelo OSI se combinan en la capa de Aplicación del modelo TCP/IP?",
-      "opts": [
-        "Capa de Aplicación, Presentación y Sesión",
-        "Capa de Aplicación y Transporte",
-        "Capa de Red y Enlace",
-        "Capa Física y Enlace"
-      ],
-      "correct": 0,
-      "exp": "La capa de Aplicación de TCP/IP engloba las capas de Aplicación, Presentación y Sesión de OSI."
-    },
-    {
-      "q": "¿Qué protocolo utiliza UDP en la capa de Transporte para consultas típicas de DNS?",
-      "opts": [
-        "DHCP",
-        "SNMP",
-        "DNS",
-        "NTP"
-      ],
-      "correct": 2,
-      "exp": "Las consultas DNS suelen enviarse mediante UDP, aunque también puede usar TCP en casos especiales."
-    },
-    {
-      "q": "Un paquete captura muestra puerto origen 12345 y puerto destino 80. ¿Qué protocolo de transporte es más probable que se esté usando?",
-      "opts": [
+        "IP",
         "TCP",
         "UDP",
-        "ICMP",
-        "ARP"
+        "HTTP"
       ],
       "correct": 0,
-      "exp": "El puerto 80 corresponde al servicio HTTP, que funciona sobre TCP."
+      "exp": "El Protocolo de Internet (IP) funciona en la capa de Red (capa 3)."
     },
     {
-      "q": "¿En qué capa del modelo OSI se definen las direcciones MAC?",
+      "q": "¿Qué puerto se utiliza habitualmente para la presentación de correo electrónico mediante SMTP (submission)?",
       "opts": [
-        "Capa Física",
-        "Capa de Enlace de datos",
-        "Capa de Red",
-        "Capa de Transporte"
+        "25",
+        "587",
+        "110",
+        "143"
       ],
       "correct": 1,
-      "exp": "Las direcciones MAC son parte de la Capa de Enlace de datos."
+      "exp": "El puerto 587 está reservado para la presentación de mensajes SMTP autenticados."
     },
     {
-      "q": "¿Qué dispositivo puede realizar tanto enrutamiento (capa 3) como conmutación (capa 2)?",
+      "q": "¿Qué dispositivo puede dividir (segmentar) un dominio de broadcast?",
       "opts": [
-        "Hub",
-        "Bridge",
+        "Switch",
         "Router",
-        "Switch de Capa 3"
+        "Hub",
+        "Repetidor"
       ],
-      "correct": 3,
-      "exp": "Un switch de capa 3 combina funciones de conmutación y enrutamiento."
+      "correct": 1,
+      "exp": "Los routers separan dominios de broadcast al no reenviar paquetes de difusión entre sus interfaces."
+    },
+    {
+      "q": "En TCP, ¿qué mecanismo provee el control de flujo entre emisor y receptor?",
+      "opts": [
+        "Ventana deslizante (sliding window)",
+        "Evitación de congestión",
+        "Suma de verificación (checksum)",
+        "Three‑way handshake"
+      ],
+      "correct": 0,
+      "exp": "El algoritmo de ventana deslizante regula la cantidad de datos que el emisor puede enviar sin recibir acuse de recibo."
+    },
+    {
+      "q": "¿Cuál de los siguientes puertos es el predeterminado para el protocolo DNS?",
+      "opts": [
+        "53",
+        "80",
+        "22",
+        "161"
+      ],
+      "correct": 0,
+      "exp": "El puerto 53/tcp y 53/udp están asignados al servicio DNS."
     }
   ]
 }
