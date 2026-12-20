@@ -1,182 +1,171 @@
 {
-  "generated_at": "2026-12-19T11:43:26.366Z",
+  "generated_at": "2026-12-20T11:51:07.191Z",
   "source": "groq/openai/gpt-oss-120b",
   "questions": [
     {
-      "q": "¿Cuál es la PDU (Unidad de Datos) que se maneja en la capa de Transporte del modelo OSI?",
+      "q": "¿En qué capa del modelo OSI se encuentra la dirección lógica (IP)?",
+      "opts": [
+        "Capa Física",
+        "Capa de Enlace de datos",
+        "Capa de Red",
+        "Capa de Transporte"
+      ],
+      "correct": 2,
+      "exp": "La dirección IP es un identificador lógico que opera en la capa de Red del modelo OSI."
+    },
+    {
+      "q": "¿Cuál es la unidad de datos (PDU) que se utiliza en la capa de Transporte del modelo OSI?",
+      "opts": [
+        "Trama (Frame)",
+        "Segmento (Segment)",
+        "Datagrama (Datagram)",
+        "Paquete (Packet)"
+      ],
+      "correct": 1,
+      "exp": "En la capa de Transporte, los protocolos TCP y UDP añaden un encabezado a los datos, formando un segmento."
+    },
+    {
+      "q": "¿Qué protocolo pertenece tradicionalmente a la capa de Sesión del modelo OSI?",
+      "opts": [
+        "SMB",
+        "HTTP",
+        "NetBIOS",
+        "PPTP"
+      ],
+      "correct": 2,
+      "exp": "NetBIOS es un protocolo que proporciona servicios de sesión y se ubica en la capa de Sesión del modelo OSI."
+    },
+    {
+      "q": "¿Cuál es el número de puerto TCP/UDP estándar utilizado por HTTPS?",
+      "opts": [
+        "80",
+        "21",
+        "443",
+        "25"
+      ],
+      "correct": 2,
+      "exp": "HTTPS utiliza el puerto seguro 443 para establecer comunicaciones cifradas sobre TLS/SSL."
+    },
+    {
+      "q": "En el modelo TCP/IP, la capa de Enlace (Link) agrupa qué capas del modelo OSI?",
+      "opts": [
+        "Capa Física y Capa de Enlace de datos",
+        "Capa de Red y Capa de Transporte",
+        "Capa de Sesión y Capa de Presentación",
+        "Capa de Aplicación y Capa de Presentación"
+      ],
+      "correct": 0,
+      "exp": "La capa de Enlace combina la capa Física y la capa de Enlace de datos del modelo OSI."
+    },
+    {
+      "q": "¿Qué dispositivo opera principalmente en la capa de Red y enruta paquetes basándose en direcciones IP?",
+      "opts": [
+        "Switch",
+        "Hub",
+        "Router",
+        "Bridge"
+      ],
+      "correct": 2,
+      "exp": "El router examina la dirección IP de destino y decide la mejor ruta para cada paquete."
+    },
+    {
+      "q": "Durante el proceso de encapsulación, ¿qué encabezado se agrega primero a los datos de la aplicación?",
+      "opts": [
+        "Encabezado de Aplicación",
+        "Encabezado de Transporte",
+        "Encabezado de Red",
+        "Encabezado de Enlace"
+      ],
+      "correct": 1,
+      "exp": "Primero se añade el encabezado de la capa de Transporte (por ejemplo, TCP o UDP) antes que los de capas inferiores."
+    },
+    {
+      "q": "En UDP, ¿cuál de las siguientes afirmaciones es verdadera?",
+      "opts": [
+        "Garantiza la entrega de los paquetes",
+        "Realiza corrección de errores",
+        "No implementa control de flujo",
+        "Utiliza el proceso de three‑way handshake"
+      ],
+      "correct": 2,
+      "exp": "UDP es un protocolo sin conexión que no ofrece control de flujo ni garantía de entrega."
+    },
+    {
+      "q": "¿Qué número de puerto está asignado al servicio DNS?",
+      "opts": [
+        "53",
+        "110",
+        "23",
+        "8080"
+      ],
+      "correct": 0,
+      "exp": "El Sistema de Nombres de Dominio (DNS) usa el puerto 53 tanto en TCP como en UDP."
+    },
+    {
+      "q": "¿Cuál es la unidad de datos (PDU) que la capa de Red del modelo OSI utiliza?",
       "opts": [
         "Segmento",
         "Datagrama",
-        "Trama",
-        "Paquete"
+        "Paquete",
+        "Trama"
       ],
-      "correct": 0,
-      "exp": "En la capa de Transporte la PDU se denomina segmento (para TCP) o datagrama (para UDP); aquí se pide el término genérico."
+      "correct": 2,
+      "exp": "En la capa de Red, los datos se encapsulan en paquetes que contienen direcciones IP."
     },
     {
-      "q": "En el modelo TCP/IP, ¿qué capa corresponde a la capa de Enlace de datos del modelo OSI?",
+      "q": "¿Qué protocolo del modelo OSI opera en la capa de Enlace de datos y define direcciones MAC?",
       "opts": [
-        "Capa de Red",
-        "Capa de Acceso a la Red",
+        "IP",
+        "ARP",
+        "Ethernet",
+        "TCP"
+      ],
+      "correct": 2,
+      "exp": "Ethernet define la estructura de la trama y utiliza direcciones MAC para la entrega en la capa de Enlace."
+    },
+    {
+      "q": "En el proceso de establecimiento de una conexión TCP (three‑way handshake), ¿qué bandera contiene el segundo segmento (SYN‑ACK)?",
+      "opts": [
+        "SYN",
+        "ACK",
+        "FIN",
+        "RST"
+      ],
+      "correct": 1,
+      "exp": "El segundo segmento lleva la bandera ACK para reconocer el SYN recibido, además de volver a enviar SYN."
+    },
+    {
+      "q": "¿En qué capa del modelo OSI suele implementarse la encriptación/decriptación mediante SSL/TLS?",
+      "opts": [
         "Capa de Aplicación",
+        "Capa de Presentación",
+        "Capa de Sesión",
         "Capa de Transporte"
       ],
       "correct": 1,
-      "exp": "La capa de Acceso a la Red (también llamada capa de Enlace) del modelo TCP/IP agrupa las funciones de las capas Física y Enlace del OSI."
+      "exp": "SSL/TLS se ubica habitualmente en la capa de Presentación, proporcionando cifrado entre la aplicación y la red."
     },
     {
-      "q": "¿Cuál de los siguientes protocolos opera en la capa de Sesión del modelo OSI?",
+      "q": "¿Qué dispositivo funciona en la capa de Enlace de datos y utiliza tablas de direcciones MAC para reenviar tramas?",
       "opts": [
-        "HTTP",
-        "SMTP",
-        "NetBIOS",
-        "ICMP"
-      ],
-      "correct": 2,
-      "exp": "NetBIOS provee servicios de sesión y nombre, mientras los demás operan en capas de aplicación o red."
-    },
-    {
-      "q": "¿Qué puerto TCP es utilizado por defecto para el protocolo HTTPS?",
-      "opts": [
-        "80",
-        "443",
-        "21",
-        "25"
-      ],
-      "correct": 1,
-      "exp": "HTTPS utiliza TCP sobre el puerto 443 por convención."
-    },
-    {
-      "q": "¿Qué encabezado se agrega último en la encapsulación de un paquete IP?",
-      "opts": [
-        "Encabezado de capa de Enlace",
-        "Encabezado de capa de Red",
-        "Encabezado de capa de Transporte",
-        "Encabezado de capa de Aplicación"
-      ],
-      "correct": 0,
-      "exp": "Al descender por las capas, el último encabezado que se añade es el de la capa de Enlace (capa 2)."
-    },
-    {
-      "q": "¿Cuál de los siguientes dispositivos opera principalmente en la capa 3 del modelo OSI?",
-      "opts": [
-        "Switch",
-        "Hub",
         "Router",
+        "Switch",
+        "Módem",
         "Repetidor"
       ],
-      "correct": 2,
-      "exp": "El router toma decisiones de encaminamiento basadas en direcciones IP, función propia de la capa de Red (capa 3)."
-    },
-    {
-      "q": "¿Qué diferencia principal existe entre TCP y UDP respecto a la confiabilidad?",
-      "opts": [
-        "TCP garantiza entrega, UDP no",
-        "UDP garantiza entrega, TCP no",
-        "Ambos garantizan entrega",
-        "Ninguno garantiza entrega"
-      ],
-      "correct": 0,
-      "exp": "TCP incluye control de flujo, acuse de recibo y retransmisiones; UDP es sin conexión y no garantiza entrega."
-    },
-    {
-      "q": "¿En cuál capa del modelo OSI se realizan las funciones de enrutamiento?",
-      "opts": [
-        "Capa de Red",
-        "Capa de Transporte",
-        "Capa de Enlace",
-        "Capa de Sesión"
-      ],
-      "correct": 0,
-      "exp": "El enrutamiento se lleva a cabo en la capa de Red, donde se manejan direcciones lógicas como IP."
-    },
-    {
-      "q": "El protocolo ARP pertenece a cuál capa del modelo OSI?",
-      "opts": [
-        "Capa de Aplicación",
-        "Capa de Enlace de datos",
-        "Capa de Red",
-        "Capa Física"
-      ],
       "correct": 1,
-      "exp": "ARP traduce direcciones IP a MAC y opera en la capa de Enlace de datos (capa 2)."
+      "exp": "El switch aprende direcciones MAC y las usa para decidir a qué puerto reenviar cada trama."
     },
     {
-      "q": "En el modelo TCP/IP, ¿qué protocolo se ubica en la capa de Internet?",
+      "q": "¿Cuál de los siguientes no es un número de puerto TCP válido?",
       "opts": [
-        "TCP",
-        "UDP",
-        "IP",
-        "HTTP"
+        "0",
+        "22",
+        "65535",
+        "70000"
       ],
-      "correct": 2,
-      "exp": "La capa de Internet corresponde al nivel de red del modelo OSI y su protocolo principal es IP."
-    },
-    {
-      "q": "¿Cuál es la PDU que se utiliza en la capa de Enlace de datos?",
-      "opts": [
-        "Trama",
-        "Paquete",
-        "Segmento",
-        "Mensaje"
-      ],
-      "correct": 0,
-      "exp": "En la capa de Enlace la unidad de datos se llama trama (frame)."
-    },
-    {
-      "q": "¿Qué puerto UDP es usado por el protocolo DNS?",
-      "opts": [
-        "53",
-        "25",
-        "110",
-        "443"
-      ],
-      "correct": 0,
-      "exp": "El servicio DNS escucha en el puerto UDP 53 por defecto."
-    },
-    {
-      "q": "En la desencapsulación de un datagrama recibido, ¿qué capa elimina primero el encabezado?",
-      "opts": [
-        "Capa de Aplicación",
-        "Capa de Enlace",
-        "Capa de Red",
-        "Capa de Transporte"
-      ],
-      "correct": 1,
-      "exp": "Al subir por las capas, la capa de Enlace (capa 2) quita primero su propio encabezado."
-    },
-    {
-      "q": "¿Cuál de los siguientes modelos combina las capas de sesión y presentación del modelo OSI en una sola capa?",
-      "opts": [
-        "Modelo TCP/IP",
-        "Modelo OSI",
-        "Modelo híbrido",
-        "Modelo de referencia IEEE"
-      ],
-      "correct": 0,
-      "exp": "El modelo TCP/IP agrupa sesión y presentación dentro de su capa de Aplicación."
-    },
-    {
-      "q": "En una arquitectura de red, ¿qué dispositivo se utiliza para dividir dominios de colisión y crear dominios de broadcast?",
-      "opts": [
-        "Switch",
-        "Router",
-        "Hub",
-        "Bridge"
-      ],
-      "correct": 0,
-      "exp": "Los switches operan a nivel de capa 2, separando dominios de colisión y manteniendo un único dominio de broadcast por VLAN."
-    },
-    {
-      "q": "¿Cuál es el número de la capa del modelo OSI que corresponde al protocolo HTTP?",
-      "opts": [
-        "Capa 5 (Sesión)",
-        "Capa 6 (Presentación)",
-        "Capa 7 (Aplicación)",
-        "Capa 4 (Transporte)"
-      ],
-      "correct": 2,
-      "exp": "HTTP es un protocolo de la capa de Aplicación (capa 7) del modelo OSI."
+      "correct": 3,
+      "exp": "Los puertos TCP están definidos en el rango 0‑65535; 70000 está fuera de ese rango."
     }
   ]
 }
