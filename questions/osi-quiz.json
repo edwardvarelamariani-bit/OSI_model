@@ -1,171 +1,182 @@
 {
-  "generated_at": "2026-12-24T13:32:33.037Z",
+  "generated_at": "2026-12-25T13:23:14.238Z",
   "source": "groq/openai/gpt-oss-120b",
   "questions": [
     {
-      "q": "¿En qué capa del modelo OSI se gestiona el direccionamiento lógico?",
+      "q": "¿En qué capa del modelo OSI se realiza el encaminamiento (routing) de paquetes?",
       "opts": [
-        "Capa Física",
-        "Capa de Enlace de datos",
-        "Capa de Red",
-        "Capa de Transporte"
-      ],
-      "correct": 2,
-      "exp": "El direccionamiento lógico (IP) se maneja en la capa de Red (capa 3)."
-    },
-    {
-      "q": "¿Cómo se denomina la PDU en la capa de Transporte del modelo OSI?",
-      "opts": [
-        "Trama",
-        "Segmento",
-        "Datagrama",
-        "Paquete"
-      ],
-      "correct": 1,
-      "exp": "En la capa de Transporte la unidad de datos se llama segmento (TCP) o datagrama (UDP); el término genérico es segmento."
-    },
-    {
-      "q": "¿Cuál de las siguientes capas OSI corresponde a la capa Internet del modelo TCP/IP?",
-      "opts": [
-        "Capa de Enlace de datos",
+        "Capa de Enlace",
         "Capa de Red",
         "Capa de Transporte",
         "Capa de Aplicación"
       ],
       "correct": 1,
-      "exp": "La capa Internet de TCP/IP equivale a la capa de Red (capa 3) del modelo OSI."
+      "exp": "El encaminamiento es función de la Capa de Red (capa 3)."
     },
     {
-      "q": "¿Cuál de los siguientes protocolos opera en la capa de Aplicación del modelo OSI?",
+      "q": "¿Cuál es el nombre de la PDU (Unidad de Datos) en la capa de Transporte?",
+      "opts": [
+        "Trama",
+        "Segmento",
+        "Paquete",
+        "Bit"
+      ],
+      "correct": 1,
+      "exp": "En la capa de Transporte la PDU se llama segmento (TCP) o datagrama (UDP)."
+    },
+    {
+      "q": "¿Qué protocolo opera principalmente en la capa de Sesión del modelo OSI?",
+      "opts": [
+        "TLS",
+        "SMTP",
+        "FTP",
+        "DHCP"
+      ],
+      "correct": 0,
+      "exp": "TLS (Transport Layer Security) se sitúa en la capa de Sesión, proporcionando control de diálogo y sincronización."
+    },
+    {
+      "q": "El puerto TCP 443 se utiliza habitualmente para:",
       "opts": [
         "HTTP",
-        "TCP",
-        "IP",
-        "Ethernet"
-      ],
-      "correct": 0,
-      "exp": "HTTP es un protocolo de aplicación, por lo que funciona en la capa 7 del modelo OSI."
-    },
-    {
-      "q": "¿Qué puerto utiliza el protocolo DNS sobre UDP?",
-      "opts": [
-        "53",
-        "80",
-        "443",
-        "25"
-      ],
-      "correct": 0,
-      "exp": "El DNS usa el puerto 53 tanto para UDP como para TCP, aunque la mayoría de consultas son UDP."
-    },
-    {
-      "q": "En el proceso de encapsulación, ¿dónde se añade la cabecera Ethernet?",
-      "opts": [
-        "Después de la cabecera IP",
-        "Antes de la cabecera IP",
-        "Después de la cabecera TCP",
-        "Antes de los datos de la aplicación"
-      ],
-      "correct": 0,
-      "exp": "La cabecera Ethernet se agrega después de la cabecera IP, formando la PDU de la capa de Enlace."
-    },
-    {
-      "q": "¿Qué dispositivo funciona principalmente en la capa 2 del modelo OSI?",
-      "opts": [
-        "Router",
-        "Switch",
-        "Hub",
-        "Firewall"
-      ],
-      "correct": 1,
-      "exp": "Un switch opera en la capa de Enlace de datos, conmutando tramas según direcciones MAC."
-    },
-    {
-      "q": "¿Cuál de los siguientes protocolos de transporte es sin conexión?",
-      "opts": [
-        "TCP",
-        "UDP",
-        "SCTP",
-        "DCCP"
-      ],
-      "correct": 1,
-      "exp": "UDP es un protocolo de transporte sin conexión, no establece sesión ni garantiza entrega."
-    },
-    {
-      "q": "¿Cuál es el tamaño máximo de la carga útil de un segmento TCP en IPv4 sin fragmentación, asumiendo una MTU de 1500 bytes?",
-      "opts": [
-        "1460 bytes",
-        "1500 bytes",
-        "65535 bytes",
-        "65535-20-20 bytes"
-      ],
-      "correct": 0,
-      "exp": "1500 MTU – 20 bytes de cabecera IP – 20 bytes de cabecera TCP = 1460 bytes de datos."
-    },
-    {
-      "q": "En el modelo OSI, ¿qué capa se encarga de la detección de errores mediante CRC?",
-      "opts": [
-        "Capa Física",
-        "Capa de Enlace de datos",
-        "Capa de Red",
-        "Capa de Transporte"
-      ],
-      "correct": 1,
-      "exp": "La capa de Enlace de datos utiliza CRC u otros códigos para detectar errores en las tramas."
-    },
-    {
-      "q": "¿Qué protocolo proporciona un inicio de sesión remoto seguro?",
-      "opts": [
-        "Telnet",
-        "SSH",
+        "HTTPS",
         "FTP",
         "SMTP"
       ],
       "correct": 1,
-      "exp": "SSH cifra la sesión y autentica al usuario, a diferencia de Telnet que es texto plano."
+      "exp": "El puerto 443 es el puerto estándar para HTTPS, la versión segura de HTTP."
     },
     {
-      "q": "¿Cuál es el puerto registrado para syslog sobre TCP (TLS)?",
+      "q": "¿Cuál de los siguientes dispositivos funciona principalmente en la capa de Enlace de datos?",
       "opts": [
-        "514/TCP",
-        "1514/TCP",
-        "1514/UDP",
-        "6514/TCP"
+        "Switch",
+        "Router",
+        "Firewall",
+        "Proxy"
       ],
-      "correct": 3,
-      "exp": "El syslog seguro (Syslog‑TLS) utiliza el puerto 6514/TCP según la IANA."
+      "correct": 0,
+      "exp": "Los switches operan en la capa 2 (Enlace) usando direcciones MAC para reenviar tramas."
     },
     {
-      "q": "En el modelo TCP/IP, ¿qué capa combina las capas de Sesión y Presentación del modelo OSI?",
+      "q": "En la comparación TCP vs UDP, ¿qué protocolo garantiza la retransmisión automática de datos perdidos?",
+      "opts": [
+        "TCP",
+        "UDP",
+        "Ambos",
+        "Ninguno"
+      ],
+      "correct": 0,
+      "exp": "TCP incluye mecanismos de control de errores y retransmisión; UDP no los tiene."
+    },
+    {
+      "q": "¿Qué capas del modelo OSI se combinan en la capa de Enlace (Link) del modelo TCP/IP?",
+      "opts": [
+        "Física y Enlace",
+        "Red y Transporte",
+        "Red y Enlace",
+        "Sesión y Presentación"
+      ],
+      "correct": 0,
+      "exp": "La capa de Enlace del modelo TCP/IP engloba las capas Física y de Enlace del modelo OSI."
+    },
+    {
+      "q": "Durante la encapsulación, ¿qué cabecera se añade primero al dato original?",
       "opts": [
         "Aplicación",
         "Transporte",
-        "Internet",
-        "Acceso a la red"
-      ],
-      "correct": 0,
-      "exp": "La capa de Aplicación del modelo TCP/IP engloba tanto la capa de Sesión como la de Presentación del OSI."
-    },
-    {
-      "q": "¿Cuál de las siguientes NO es una función de la capa de Red?",
-      "opts": [
-        "Enrutamiento",
-        "Direccionamiento lógico",
-        "Control de flujo",
-        "Fragmentación"
-      ],
-      "correct": 2,
-      "exp": "El control de flujo es una función de la capa de Transporte, no de la capa de Red."
-    },
-    {
-      "q": "Durante el handshake de tres vías de TCP, ¿qué bandera se establece en el segundo segmento enviado por el servidor?",
-      "opts": [
-        "SYN",
-        "ACK",
-        "FIN",
-        "RST"
+        "Red",
+        "Enlace"
       ],
       "correct": 1,
-      "exp": "El segundo segmento lleva la bandera ACK (junto con SYN), indicando que el servidor recibió el SYN inicial."
+      "exp": "Al descender por el modelo, la capa de Transporte añade su cabecera antes que la capa de Red o Enlace."
+    },
+    {
+      "q": "¿Qué protocolo utiliza el puerto 53 UDP de forma predeterminada?",
+      "opts": [
+        "DNS",
+        "DHCP",
+        "NTP",
+        "SNMP"
+      ],
+      "correct": 0,
+      "exp": "El DNS utiliza el puerto 53 tanto en UDP como en TCP, siendo UDP el más común para consultas rápidas."
+    },
+    {
+      "q": "¿En cuál capa se verifica la integridad mediante checksum en la pila TCP/IP?",
+      "opts": [
+        "Transporte",
+        "Red",
+        "Enlace",
+        "Aplicación"
+      ],
+      "correct": 0,
+      "exp": "Tanto TCP como UDP (capa de Transporte) utilizan checksum para comprobar la integridad de los datos."
+    },
+    {
+      "q": "¿Cuál de los siguientes protocolos pertenece a la capa de Presentación?",
+      "opts": [
+        "HTTP",
+        "TLS",
+        "ICMP",
+        "ARP"
+      ],
+      "correct": 1,
+      "exp": "TLS (Transport Layer Security) se ubica en la capa de Presentación, proporcionando cifrado y compresión."
+    },
+    {
+      "q": "¿Qué dispositivo realiza la traducción de direcciones de red (NAT)?",
+      "opts": [
+        "Router",
+        "Switch",
+        "Hub",
+        "Bridge"
+      ],
+      "correct": 0,
+      "exp": "Los routers suelen incluir funciones de NAT para traducir direcciones IP privadas a públicas."
+    },
+    {
+      "q": "¿Cuál es la unidad de datos (PDU) en la capa de Sesión?",
+      "opts": [
+        "Token",
+        "Data",
+        "Message",
+        "Stream"
+      ],
+      "correct": 1,
+      "exp": "La capa de Sesión maneja la PDU denominada \"Data\", que contiene la información de la sesión."
+    },
+    {
+      "q": "En IPv6, la cabecera de extensión \"Hop-by-Hop Options\" se procesa en qué capa del modelo OSI?",
+      "opts": [
+        "Enlace",
+        "Red",
+        "Transporte",
+        "Aplicación"
+      ],
+      "correct": 1,
+      "exp": "Las cabeceras de IPv6, incluida Hop-by-Hop, pertenecen a la capa de Red (capa 3)."
+    },
+    {
+      "q": "En el modelo TCP/IP, ¿qué capa se encarga de la fragmentación y reensamblaje de paquetes IP?",
+      "opts": [
+        "Enlace",
+        "Internet",
+        "Transporte",
+        "Aplicación"
+      ],
+      "correct": 1,
+      "exp": "La capa Internet gestiona la fragmentación y el reensamblaje de paquetes IP cuando superan el MTU."
+    },
+    {
+      "q": "¿Cuál de los siguientes puertos se asigna por defecto al protocolo SSH?",
+      "opts": [
+        "22",
+        "23",
+        "25",
+        "80"
+      ],
+      "correct": 0,
+      "exp": "El puerto 22/tcp es el puerto estándar para SSH (Secure Shell)."
     }
   ]
 }
