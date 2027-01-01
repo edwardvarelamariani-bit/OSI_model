@@ -1,171 +1,171 @@
 {
-  "generated_at": "2026-12-31T14:08:19.494Z",
+  "generated_at": "2027-01-01T14:44:45.227Z",
   "source": "groq/openai/gpt-oss-120b",
   "questions": [
     {
-      "q": "¿Cuál es la capa del modelo OSI que se encarga de la transmisión fiable de datos entre dos hosts?",
+      "q": "¿En qué capa del modelo OSI se realiza el encaminamiento (routing) de paquetes?",
       "opts": [
-        "Capa de Enlace de Datos",
-        "Capa de Red",
+        "Capa de Aplicación",
         "Capa de Transporte",
-        "Capa de Aplicación"
+        "Capa de Red",
+        "Capa de Enlace de datos"
       ],
       "correct": 2,
-      "exp": "La capa de Transporte (capa 4) garantiza la entrega fiable mediante protocolos como TCP."
+      "exp": "El encaminamiento se efectúa en la capa de Red (capa 3)."
     },
     {
-      "q": "En la capa de Red del modelo OSI, ¿cuál es la unidad de datos (PDU) que se transmite?",
+      "q": "¿Cuál es el nombre de la PDU (unidad de datos) en la capa de Transporte del modelo OSI?",
       "opts": [
         "Trama",
         "Paquete",
         "Segmento",
-        "Datagrama"
+        "Bit"
+      ],
+      "correct": 2,
+      "exp": "En la capa de Transporte la PDU se denomina segmento."
+    },
+    {
+      "q": "¿Qué protocolo de la capa de Aplicación pertenece al modelo TCP/IP?",
+      "opts": [
+        "TCP",
+        "IP",
+        "HTTP",
+        "ICMP"
+      ],
+      "correct": 2,
+      "exp": "HTTP es un protocolo de la capa de Aplicación en la suite TCP/IP."
+    },
+    {
+      "q": "¿Cuál es el número de puerto estándar utilizado por el servicio DNS?",
+      "opts": [
+        "21",
+        "25",
+        "53",
+        "110"
+      ],
+      "correct": 2,
+      "exp": "El DNS opera habitualmente en el puerto 53 (UDP/TCP)."
+    },
+    {
+      "q": "¿Qué dispositivo de red opera en la capa 2 del modelo OSI y aprende direcciones MAC?",
+      "opts": [
+        "Router",
+        "Switch",
+        "Hub",
+        "Bridge"
       ],
       "correct": 1,
-      "exp": "En la capa de Red la PDU se denomina paquete."
+      "exp": "Un switch funciona en la capa de Enlace de datos y utiliza una tabla de direcciones MAC."
     },
     {
-      "q": "¿Cuál de las siguientes capas del modelo TCP/IP corresponde aproximadamente a la capa de Sesión del modelo OSI?",
+      "q": "Durante la encapsulación en el origen, ¿qué cabecera se añade primero al bloque de datos?",
       "opts": [
-        "Capa de Acceso a la Red",
-        "Capa de Internet",
-        "Capa de Transporte",
-        "Capa de Aplicación"
+        "Cabecera de la capa de Enlace",
+        "Cabecera de la capa de Red",
+        "Cabecera de la capa de Transporte",
+        "Cabecera de la capa Física"
       ],
-      "correct": 3,
-      "exp": "La capa de Aplicación del modelo TCP/IP engloba las funciones de presentación y sesión del modelo OSI."
+      "correct": 2,
+      "exp": "Primero se añade la cabecera de la capa de Transporte (segmento) antes de la de Red y Enlace."
     },
     {
-      "q": "¿Qué número de puerto TCP se utiliza habitualmente para establecer una conexión segura HTTPS?",
+      "q": "¿Qué protocolo de capa de aplicación utiliza UDP como transporte y típicamente opera en el puerto 53?",
+      "opts": [
+        "HTTP",
+        "DNS",
+        "FTP",
+        "SSH"
+      ],
+      "correct": 1,
+      "exp": "DNS utiliza UDP en la mayoría de sus consultas y suele usar el puerto 53."
+    },
+    {
+      "q": "¿Qué capas del modelo OSI se combinan en la capa Internet del modelo TCP/IP?",
+      "opts": [
+        "Aplicación + Presentación",
+        "Sesión + Transporte",
+        "Red + Enlace + Física",
+        "Transporte + Red"
+      ],
+      "correct": 2,
+      "exp": "La capa Internet agrupa las capas de Red, Enlace y Física del modelo OSI."
+    },
+    {
+      "q": "¿Cuál de los siguientes protocolos proporciona un flujo de bytes confiable y orientado a conexión?",
+      "opts": [
+        "UDP",
+        "TCP",
+        "ICMP",
+        "IP"
+      ],
+      "correct": 1,
+      "exp": "TCP garantiza entrega fiable, ordenada y sin pérdidas."
+    },
+    {
+      "q": "¿Cuál de los siguientes es un dispositivo de capa 3?",
+      "opts": [
+        "Switch",
+        "Hub",
+        "Router",
+        "Repeater"
+      ],
+      "correct": 2,
+      "exp": "El router opera en la capa de Red (capa 3) y dirige paquetes entre redes."
+    },
+    {
+      "q": "En el proceso de establecimiento de conexión TCP (three‑way handshake), ¿qué bandera NO se utiliza?",
+      "opts": [
+        "SYN",
+        "ACK",
+        "FIN",
+        "SYN‑ACK"
+      ],
+      "correct": 2,
+      "exp": "La bandera FIN se usa para terminar la conexión, no para iniciarla."
+    },
+    {
+      "q": "¿Qué unidad de datos corresponde a la capa Física del modelo OSI?",
+      "opts": [
+        "Bit",
+        "Trama",
+        "Paquete",
+        "Segmento"
+      ],
+      "correct": 0,
+      "exp": "La capa Física transmite los bits individuales sobre el medio."
+    },
+    {
+      "q": "¿Qué número de puerto se utiliza habitualmente para HTTPS?",
       "opts": [
         "80",
         "443",
-        "22",
-        "21"
+        "21",
+        "25"
       ],
       "correct": 1,
-      "exp": "El puerto 443 está asignado a HTTPS."
+      "exp": "HTTPS, la versión segura de HTTP, usa el puerto 443."
     },
     {
-      "q": "Durante el proceso de encapsulación, ¿qué información se añade primero al segmento de datos?",
+      "q": "¿Qué protocolo se emplea para resolver direcciones MAC a partir de direcciones IP?",
       "opts": [
-        "Dirección IP de origen y destino",
-        "Dirección MAC de origen y destino",
-        "Cabecera TCP/UDP",
-        "Cabecera de la capa de aplicación"
-      ],
-      "correct": 2,
-      "exp": "Primero se añaden las direcciones MAC en la capa de Enlace de Datos."
-    },
-    {
-      "q": "¿En qué capa del modelo OSI opera un switch Ethernet?",
-      "opts": [
-        "Capa Física",
-        "Capa de Enlace de Datos",
-        "Capa de Red",
-        "Capa de Transporte"
-      ],
-      "correct": 1,
-      "exp": "Los switches funcionan en la capa 2, la de Enlace de Datos, usando direcciones MAC."
-    },
-    {
-      "q": "¿Cuál es la principal diferencia entre TCP y UDP?",
-      "opts": [
-        "TCP es sin conexión, UDP es orientado a conexión",
-        "TCP garantiza entrega ordenada, UDP no lo hace",
-        "TCP usa puertos de 16 bits, UDP usa 32 bits",
-        "TCP funciona en la capa de aplicación, UDP en la capa de red"
-      ],
-      "correct": 1,
-      "exp": "TCP ofrece entrega fiable y ordenada, mientras que UDP es no fiable y sin orden."
-    },
-    {
-      "q": "¿Cuál de los siguientes protocolos opera en la capa de Aplicación del modelo OSI?",
-      "opts": [
-        "ICMP",
+        "DHCP",
         "ARP",
-        "SMTP",
-        "IP"
+        "DNS",
+        "NAT"
+      ],
+      "correct": 1,
+      "exp": "ARP (Address Resolution Protocol) traduce IP a MAC en la red local."
+    },
+    {
+      "q": "En el modelo OSI, ¿qué capa es responsable de proporcionar funciones de cifrado y compresión?",
+      "opts": [
+        "Sesión",
+        "Aplicación",
+        "Presentación",
+        "Transporte"
       ],
       "correct": 2,
-      "exp": "SMTP es un protocolo de la capa de Aplicación, usado para envío de correo electrónico."
-    },
-    {
-      "q": "Una dirección IPv4 tiene una longitud de:",
-      "opts": [
-        "16 bits",
-        "32 bits",
-        "64 bits",
-        "128 bits"
-      ],
-      "correct": 1,
-      "exp": "Una dirección IPv4 está compuesta por 32 bits."
-    },
-    {
-      "q": "¿Qué función realiza el protocolo ARP dentro de la capa de Red?",
-      "opts": [
-        "Asignar direcciones IP a hosts",
-        "Resolver direcciones IP en direcciones MAC",
-        "Establecer rutas estáticas",
-        "Cifrar datos de la capa de aplicación"
-      ],
-      "correct": 1,
-      "exp": "ARP traduce una dirección IP a la correspondiente dirección MAC."
-    },
-    {
-      "q": "Si un paquete IP supera el MTU de la red intermedia, ¿qué proceso se lleva a cabo?",
-      "opts": [
-        "Encapsulamiento",
-        "Fragmentación",
-        "Encabezado de control",
-        "Enrutamiento"
-      ],
-      "correct": 1,
-      "exp": "El paquete se fragmenta en unidades más pequeñas para adaptarse al MTU."
-    },
-    {
-      "q": "El servicio DNS utiliza UDP para la mayoría de sus consultas, pero recurre a TCP en ciertos casos. ¿Cuál es uno de esos casos?",
-      "opts": [
-        "Cuando la consulta es para una zona inversa",
-        "Cuando la respuesta supera los 512 bytes",
-        "Cuando se solicita una dirección IPv6",
-        "Cuando se usa un puerto distinto al 53"
-      ],
-      "correct": 1,
-      "exp": "Si la respuesta DNS supera 512 bytes, se cambia a TCP para evitar truncamiento."
-    },
-    {
-      "q": "¿Cuál es el objetivo principal de NAT (Network Address Translation) en una red?",
-      "opts": [
-        "Aumentar la velocidad de enrutamiento",
-        "Ocultar direcciones IP internas y permitir la reutilización de IP públicas",
-        "Asignar direcciones MAC a dispositivos",
-        "Crear túneles VPN"
-      ],
-      "correct": 1,
-      "exp": "NAT traduce direcciones IP privadas a una o más direcciones públicas, ocultando la red interna."
-    },
-    {
-      "q": "En el modelo OSI, ¿en qué capa se sitúa típicamente el protocolo TLS/SSL?",
-      "opts": [
-        "Capa de Aplicación",
-        "Capa de Presentación",
-        "Capa de Sesión",
-        "Capa de Transporte"
-      ],
-      "correct": 1,
-      "exp": "TLS se considera parte de la capa de Presentación, proporcionando cifrado y formato de datos."
-    },
-    {
-      "q": "¿Cuál de los siguientes conceptos describe mejor la diferencia entre un socket y un puerto?",
-      "opts": [
-        "Un socket es una dirección IP, un puerto es un número de proceso",
-        "Un socket combina IP y número de puerto, mientras que el puerto es solo el número",
-        "Un socket pertenece a la capa física, el puerto a la capa de transporte",
-        "Un socket es un protocolo, el puerto es un dispositivo"
-      ],
-      "correct": 1,
-      "exp": "Un socket es la combinación de dirección IP y número de puerto; el puerto por sí solo es solo el número."
+      "exp": "La capa de Presentación (capa 6) gestiona la codificación, compresión y cifrado."
     }
   ]
 }
